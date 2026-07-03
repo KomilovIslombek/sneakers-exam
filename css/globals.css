@@ -1,0 +1,24 @@
+/* *{
+	font-family: sans-serif;
+	box-sizing: border-box;
+} */
+.container{
+	max-width: var(--container-max-width);
+  margin: 0 auto;
+	/* max-width: 1380px; */
+	width: 100%;
+}
+
+@media(max-width: 1240px){
+	.container.site-header__divider{
+		width: calc(100% - var(--header-padding-y) * 2) ;
+	}
+
+	.container{
+		padding-inline: var(--header-padding-y);
+	}
+}
+
+.b-1{
+	border: 1px solid blue;
+}

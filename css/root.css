@@ -1,0 +1,122 @@
+:root {
+  /* ============================
+     COLORS
+  ============================ */
+  --color-bg: #ffffff;
+  --color-text-primary: #1a1a1a;      /* headline / logo / nav-active black */
+  --color-text-secondary: #6b7280;    /* nav links, description paragraph */
+  --color-text-muted: #9ca3af;        /* "SNEAKER COMPANY" eyebrow, strikethrough price */
+  --color-accent: #ee7c2f;            /* primary orange - CTA bg, price, plus icon, active thumb border */
+  --color-accent-hover: #e06f22;
+  --color-badge-bg: #1a1a1a;          /* "50%" black pill badge */
+  --color-badge-text: #ffffff;
+  --color-border: #e5e7eb;            /* header divider line, thumbnail borders */
+  --color-border-light: #f3f4f6;
+  --color-qty-bg: #f3f4f6;            /* quantity stepper background */
+  --color-icon: #374151;              /* cart icon, minus/plus icons */
+  --color-hero-bg-1: #d9662a;         /* main image background gradient - orange */
+  --color-hero-bg-2: #f0c893;         /* main image background gradient - tan/sand */
+
+  /* ============================
+     TYPOGRAPHY
+  ============================ */
+  --font-family-base: 'Poppins', 'Segoe UI', -apple-system, sans-serif;
+  --font-family-heading: 'Poppins', 'Segoe UI', -apple-system, sans-serif;
+
+  --font-size-logo: 30px;
+  --font-size-nav: 15px;
+  --font-size-eyebrow: 13px;
+  --font-size-h1: 42px;
+  --font-size-body: 16px;
+  --font-size-price: 30px;
+  --font-size-price-strike: 18px;
+  --font-size-badge: 14px;
+  --font-size-button: 16px;
+  --font-size-qty: 16px;
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  --line-height-heading: 1.15;
+  --line-height-body: 1.6;
+
+  --letter-spacing-eyebrow: 0.08em;
+  --letter-spacing-nav: 0.01em;
+
+  /* ============================
+     SPACING SCALE
+  ============================ */
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 40px;
+  --space-3xl: 56px;
+  --space-4xl: 72px;
+
+  /* ============================
+     LAYOUT / CONTAINER
+  ============================ */
+  --container-max-width: 1200px;
+  --page-padding-x: 64px;
+  --header-height: 88px;
+  --header-padding-y: 24px;
+
+  --product-grid-gap: 64px;
+  --gallery-main-width: 592px;
+  --gallery-main-height: 450px;
+  --gallery-thumb-size: 100px;
+  --gallery-thumb-gap: 16px;
+
+  --content-max-width: 480px;
+
+  /* ============================
+     BORDER RADIUS
+  ============================ */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-pill: 999px;
+  --radius-avatar: 50%;
+
+  /* ============================
+     BORDERS
+  ============================ */
+  --border-width-thin: 1px;
+  --border-width-thick: 3px;
+  --border-thumb-active: 2px solid var(--color-accent);
+  --border-divider: 1px solid var(--color-border);
+
+  /* ============================
+     BUTTONS
+  ============================ */
+  --btn-cta-bg: var(--color-accent);
+  --btn-cta-text: #ffffff;
+  --btn-cta-padding-y: 18px;
+  --btn-cta-padding-x: 40px;
+  --btn-cta-radius: var(--radius-pill);
+  --btn-cta-font-weight: var(--font-weight-semibold);
+
+  --qty-stepper-height: 56px;
+  --qty-stepper-width: 160px;
+  --qty-stepper-radius: var(--radius-pill);
+  --qty-stepper-padding-x: 20px;
+
+  /* ============================
+     SHADOWS
+  ============================ */
+  --shadow-avatar: 0 0 0 2px #ffffff, 0 2px 6px rgba(0, 0, 0, 0.12);
+  --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.06);
+  --shadow-none: none;
+
+  /* ============================
+     TRANSITIONS
+  ============================ */
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+}
